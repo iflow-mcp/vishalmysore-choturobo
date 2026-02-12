@@ -1,11 +1,10 @@
 {
-  "name": "choturoboserver",
+  "name": "@iflow-mcp/vishalmysore-choturobo",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
-    "choturoboserver": "./build/index.js"
+    "iflow-mcp-vishalmysore-choturobo": "./build/index.js"
   },
   "files": [
     "build"
